@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "custom-world-height",
+	"version": "1.0.0",
+	"name": "Custom world height",
+	"description": "Allows players to set custom height limits for different dimensions using commands.",
+	"authors": [
+		"hindustani_gamer_fardin"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/",
+		"sources": "https://github.com/"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/custom-world-height/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.custom_world_height.hindustani_gamer_fardin.CustomWorldHeight"
+		],
+		"client": [
+			"com.custom_world_height.hindustani_gamer_fardin.client.CustomWorldHeightClient"
+		]
+	},
+	"mixins": [
+		"custom-world-height.mixins.json",
+		{
+			"config": "custom-world-height.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.6",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

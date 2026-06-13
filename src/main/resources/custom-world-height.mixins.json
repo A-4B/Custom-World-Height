@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.custom_world_height.hindustani_gamer_fardin.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"DimensionTypeMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
